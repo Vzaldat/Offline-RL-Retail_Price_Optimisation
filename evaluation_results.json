@@ -1,0 +1,72 @@
+{
+  "CQL": {
+    "mean_reward": 51546.631564522875,
+    "std_reward": 80671.07821974054,
+    "mean_profit": 2059925.546886006,
+    "std_profit": 1516826.2378807005,
+    "mean_steps": 10.5,
+    "action_distribution": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "Greedy (No Change)": {
+    "mean_reward": 11231.231353799041,
+    "std_reward": 0.0,
+    "mean_profit": 2762889.7605894,
+    "std_profit": 4.656612873077393e-10,
+    "mean_steps": 5.0,
+    "action_distribution": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  },
+  "Aggressive (-5%)": {
+    "mean_reward": 10072.698477954198,
+    "std_reward": 0.0,
+    "mean_profit": 2902936.9462598106,
+    "std_profit": 0.0,
+    "mean_steps": 5.0,
+    "action_distribution": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "Random": {
+    "mean_reward": 11550.37721786998,
+    "std_reward": 744.907112701413,
+    "mean_profit": 2694570.948691921,
+    "std_profit": 102583.4306710926,
+    "mean_steps": 5.0,
+    "action_distribution": [
+      0.16,
+      0.24,
+      0.14,
+      0.22,
+      0.24
+    ]
+  },
+  "Competitive": {
+    "mean_reward": 10072.698477954198,
+    "std_reward": 0.0,
+    "mean_profit": 2902936.9462598106,
+    "std_profit": 0.0,
+    "mean_steps": 5.0,
+    "action_distribution": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

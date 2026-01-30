@@ -1,0 +1,29 @@
+name: cql
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+  - pip
+
+  - pytorch
+  - torchvision
+  - torchaudio
+  
+  - gym>=0.26, <0.27
+  - d3rlpy>=2.0,<2.9
+
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - seaborn
+
+  - tqdm
+  - cloudpickle
+
+  - pip:
+    - typing-extensions
